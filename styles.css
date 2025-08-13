@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: system-ui ,Arial ,sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+    display: grid;
+    place-items: center; 
+}
+.app{
+    width: 360px;
+    max-width: 92vw;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+h1{
+    margin: 0 0 30px 0;
+    font-size: 32px;
+    text-align: center;
+    font-weight: 700;
+}
+.search-row{
+    display: flex;
+    gap: 10px;
+}
+#search-btn{
+    padding: 10px 15px;
+    border: none;
+    background: #0b84ff;
+    color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+#search-btn:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+#city-input{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+#status{
+    margin-top: 10px;
+    color: #333;
+    min-height: 22px;    
+}
+#weather{
+    margin-top: 14px;
+}
